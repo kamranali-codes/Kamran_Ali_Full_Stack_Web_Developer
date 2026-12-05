@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kamran Ali | Full Stack Web Developer (Laravel, PHP, React.js) in Multan</title>
+<meta name="description" content="Kamran Ali is a Full Stack Web Developer in Multan, Pakistan with 3+ years of experience in Laravel, PHP, React.js, MySQL and REST API development.">
+<meta name="theme-color" content="#0b1626">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Kamran Ali | Full Stack Web Developer">
+<meta property="og:description" content="Laravel, PHP, React.js, MySQL and REST API development. Based in Multan, Pakistan. Open to on-site and remote work.">
+<meta property="og:image" content="assets/images/profile-placeholder.svg">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+<link href="assets/css/style.css" rel="stylesheet">
+<script type="application/ld+json" id="ld-person">
+{"@context":"https://schema.org","@type":"Person","name":"Kamran Ali","jobTitle":"Full Stack Web Developer","email":"mailto:kamranali.contact@gmail.com","telephone":"+92 347 2212277","address":{"@type":"PostalAddress","addressLocality":"Multan","addressRegion":"Punjab","addressCountry":"PK"},"worksFor":{"@type":"Organization","name":"Developers Point (Pvt) Ltd"},"knowsAbout":["Laravel","PHP","React.js","MySQL","REST API development"]}
+</script>
+</head>
+<body>
+<a class="skip-link" href="#home">Skip to content</a>
+
+<header class="topbar d-lg-none">
+  <a class="topbar-brand" href="#home">Kamran Ali</a>
+  <button class="icon-btn" type="button" data-bs-toggle="offcanvas" data-bs-target="#sidebar" aria-controls="sidebar" aria-label="Open navigation menu"><i class="bi bi-list" aria-hidden="true"></i></button>
+</header>
+
+<aside class="sidebar offcanvas-lg offcanvas-start" tabindex="-1" id="sidebar" aria-label="Site navigation">
+  <div class="d-lg-none text-end p-2"><button type="button" class="icon-btn" data-bs-dismiss="offcanvas" data-bs-target="#sidebar" aria-label="Close navigation menu"><i class="bi bi-x-lg" aria-hidden="true"></i></button></div>
+  <div class="side-inner">
+    <div class="side-profile">
+      <div id="avatar" class="avatar" role="img" aria-label="Kamran Ali initials avatar">KA</div>
+      <p class="side-name">Kamran Ali</p>
+      <p class="side-role">Full Stack Web Developer</p>
+    </div>
+    <nav aria-label="Primary">
+      <ul class="nav-list">
+        <li><a class="nav-link-x" href="#home"><i class="bi bi-house" aria-hidden="true"></i>Home</a></li>
+        <li><a class="nav-link-x" href="#about"><i class="bi bi-person" aria-hidden="true"></i>About</a></li>
+        <li><a class="nav-link-x" href="#skills"><i class="bi bi-braces" aria-hidden="true"></i>Skills</a></li>
+        <li><a class="nav-link-x" href="#experience"><i class="bi bi-briefcase" aria-hidden="true"></i>Experience</a></li>
+        <li><a class="nav-link-x" href="#education"><i class="bi bi-mortarboard" aria-hidden="true"></i>Education</a></li>
+        <li><a class="nav-link-x" href="#projects"><i class="bi bi-folder2-open" aria-hidden="true"></i>Projects</a></li>
+        <li><a class="nav-link-x" href="#services"><i class="bi bi-grid" aria-hidden="true"></i>Services</a></li>
+        <li><a class="nav-link-x" href="#why"><i class="bi bi-patch-check" aria-hidden="true"></i>Why me</a></li>
+        <li><a class="nav-link-x" href="#contact"><i class="bi bi-envelope" aria-hidden="true"></i>Contact</a></li>
+      </ul>
+    </nav>
+    <div class="side-foot">
+      <div class="social" id="social" hidden></div>
+      <button class="theme-btn" id="themeToggle" type="button" aria-pressed="true"><i class="bi bi-moon-stars" aria-hidden="true"></i><span>Dark theme</span></button>
+    </div>
+  </div>
+</aside>
+
+<main class="content" id="main">
+  <section id="home" class="hero" aria-labelledby="hero-title">
+    <div class="wrap">
+      <p class="hero-hello">Hi, I am</p>
+      <h1 id="hero-title" class="hero-name">Kamran Ali</h1>
+      <p class="hero-title">Full Stack Web Developer</p>
+      <p class="hero-lead" id="heroLead"></p>
+      <ul class="hero-facts" id="heroFacts"></ul>
+      <div class="hero-actions" id="heroActions"></div>
+    </div>
+  </section>
+
+  <section id="about" class="section" aria-labelledby="about-h"><div class="wrap">
+    <h2 id="about-h">About me</h2>
+    <div id="aboutText" class="prose"></div>
+  </div></section>
+
+  <section id="skills" class="section alt" aria-labelledby="skills-h"><div class="wrap">
+    <h2 id="skills-h">Technical skills</h2>
+    <div id="skillsList" class="skill-rows"></div>
+  </div></section>
+
+  <section id="experience" class="section" aria-labelledby="exp-h"><div class="wrap">
+    <h2 id="exp-h">Professional experience</h2>
+    <div id="expList" class="timeline"></div>
+  </div></section>
+
+  <section id="education" class="section alt" aria-labelledby="edu-h"><div class="wrap">
+    <h2 id="edu-h">Education</h2>
+    <div id="eduList" class="edu-grid"></div>
+  </div></section>
+
+  <section id="projects" class="section" aria-labelledby="proj-h"><div class="wrap">
+    <h2 id="proj-h">Featured projects</h2>
+    <div id="projGrid" class="row g-4"></div>
+  </div></section>
+
+  <section id="services" class="section alt" aria-labelledby="serv-h"><div class="wrap">
+    <h2 id="serv-h">What I can build</h2>
+    <div id="servList" class="feature-grid"></div>
+  </div></section>
+
+  <section id="why" class="section" aria-labelledby="why-h"><div class="wrap">
+    <h2 id="why-h">Why work with me</h2>
+    <div id="whyList" class="feature-grid"></div>
+  </div></section>
+
+  <section id="contact" class="section alt" aria-labelledby="contact-h"><div class="wrap">
+    <h2 id="contact-h">Contact</h2>
+    <p class="prose" id="contactLead"></p>
+    <div class="row g-5">
+      <div class="col-lg-5"><ul class="contact-list" id="contactList"></ul></div>
+      <div class="col-lg-7">
+        <form id="contactForm" novalidate>
+          <div class="mb-3"><label for="cName" class="form-label">Your name</label>
+            <input id="cName" name="name" class="form-control" type="text" autocomplete="name" required minlength="2">
+            <div class="invalid-feedback">Enter your name (at least 2 characters).</div></div>
+          <div class="mb-3"><label for="cEmail" class="form-label">Your email</label>
+            <input id="cEmail" name="email" class="form-control" type="email" autocomplete="email" required>
+            <div class="invalid-feedback">Enter a valid email address.</div></div>
+          <div class="mb-3"><label for="cMsg" class="form-label">Message</label>
+            <textarea id="cMsg" name="message" class="form-control" rows="5" required minlength="10"></textarea>
+            <div class="invalid-feedback">Write a message of at least 10 characters.</div></div>
+          <button class="btn-x primary" type="submit"><i class="bi bi-envelope-open" aria-hidden="true"></i>Prepare email</button>
+          <p class="form-note">This opens your email app with the message filled in. Nothing is sent until you press send there.</p>
+          <p id="formStatus" class="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+  </div></section>
+
+  <footer class="footer"><div class="wrap">
+    <p class="mb-0">&copy; <span id="year"></span> Kamran Ali.</p>
+    <!-- <p class="mb-0">&copy; <span id="year"></span> Kamran Ali. Built with HTML, CSS, Bootstrap and  JavaScript.</p> -->
+  </div></footer>
+</main>
+
+<button id="toTop" class="to-top" type="button" aria-label="Back to top" hidden><i class="bi bi-arrow-up" aria-hidden="true"></i></button>
+
+<div class="modal fade" id="projModal" tabindex="-1" aria-labelledby="projModalTitle" aria-hidden="true">
+  <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable"><div class="modal-content">
+    <div class="modal-header"><h2 class="modal-title fs-4" id="projModalTitle"></h2><button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button></div>
+    <div class="modal-body" id="projModalBody"></div>
+  </div></div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
+<script src="assets/js/config.js"></script>
+<script src="assets/js/main.js"></script>
+</body>
+</html>
